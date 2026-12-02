@@ -138,3 +138,14 @@ Unless a separate license is explicitly published, this project is proprietary. 
 ---
 
 **OMNIA AI — One Intelligence. Multiple Engines.**
+
+## Development
+
+```bash
+npm ci --ignore-scripts
+cp .env.example .env.local   # set OMNIA_SIMULATION_ENABLED=true to enable the simulated endpoint
+npm run dev
+npm run lint && npm run typecheck && npm test && npm run build
+```
+
+See [SECURITY.md](SECURITY.md) and [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). M0 is a simulated foundation, not production-ready.
